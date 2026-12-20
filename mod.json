@@ -1,0 +1,23 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "baccnks.autoperformance",
+  "name": "Auto Performance",
+  "version": "v1.0.0",
+  "developer": "baccnks",
+  "description": "Activa automáticamente Low Detail Mode y Disable Shake al entrar a un nivel.",
+  "settings": {
+    "low-detail": {
+      "type": "bool",
+      "name": "Activar Low Detail Mode",
+      "default": true
+    },
+    "disable-shake": {
+      "type": "bool",
+      "name": "Activar Disable Shake",
+      "default": true
+    }
+  }
+}
