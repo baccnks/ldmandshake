@@ -4,7 +4,7 @@
 using namespace geode::prelude;
 
 class $modify(AutoPerfPlayLayer, PlayLayer) {
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
         auto gm = GameManager::get();
         auto mod = Mod::get();
 
@@ -16,6 +16,6 @@ class $modify(AutoPerfPlayLayer, PlayLayer) {
             gm->setGameVariable("0172", true);
         }
 
-        return PlayLayer::init(level, useReplay, dontCreateObjects);
+        return PlayLayer::init(level, dontCreateObjects);
     }
 };
